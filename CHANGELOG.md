@@ -6,6 +6,22 @@
 
 [Back to the game overview](README.md#english)
 
+### V10.3 · A plaza full of toys
+
+A scalloped collar of feathers, a curled tail and a small bell give the pigeon, dog and cat distinct silhouettes. The taxi keeps its yellow checker pattern on a rounded body. The scooter pairs a mint deck with coral grips. The city keeps its detailed façades and paving.
+
+[See all six roles](Gallery/README.md#english)
+
+Five simulated rounds and an eight-client loopback test passed outside the engine. A Windows Unreal build, in-game frame rates and play across separate PCs remain unverified.
+
+### V10.2 · Recognizable from behind
+
+A bob with a flower clip, a ponytail with a bow and twin buns bring the cast to six looks. In practice, press 2 for a citizen and C to cycle through local previews. Matches assign looks automatically.
+
+### V10.1 · Two dots and a round face
+
+Three citizens traded detailed faces for dot eyes, colored caps and backpacks. The arms trail each step slightly.
+
 ### V10.0 · Three faces in the crowd
 
 Swept hair and glasses, freckles and a scarf, a beard and a ribbed beanie give each citizen a distinct profile. Bag straps, collars and sneakers help distinguish them from behind. [Compare the models](Gallery/README.md#english)
@@ -39,6 +55,22 @@ The original idea was to spot a player hiding in a flock of pigeons. Moving the 
 ## 한국어
 
 [게임 소개로 돌아가기](README.md#한국어)
+
+### V10.3 · 인형들이 모인 광장
+
+비둘기의 둥근 목깃, 강아지의 말린 꼬리, 고양이의 줄무늬와 방울로 각 동물을 구분했다. 택시는 둥근 노란 차체와 체크무늬를, 킥보드는 민트색 발판과 코랄색 손잡이를 썼다. 기존 도시의 건물과 노면 질감은 유지했다.
+
+[여섯 역할의 사진 보기](Gallery/README.md#한국어)
+
+엔진 외부에서 5라운드 시뮬레이션과 한 컴퓨터에서 실행한 8인 통신 테스트를 통과했다. Windows 언리얼 빌드와 실제 프레임, 여러 PC 간 연결은 아직 확인하지 않았다.
+
+### V10.2 · 뒷모습으로 구분하는 시민
+
+꽃핀 단발, 리본 포니테일, 양쪽 묶음 머리를 추가했다. 연습에서는 2번으로 시민을 고르고 C키로 여섯 외형을 미리 볼 수 있다. 실전에서는 자동으로 배정된다.
+
+### V10.1 · 점눈 두 개와 둥근 얼굴
+
+시민 세 명의 얼굴을 단순화하고 모자와 가방에 색을 넣었다. 팔은 걸음보다 조금 늦게 따라오도록 조정했다.
 
 ### V10.0 · 시민 세 명의 인상
 

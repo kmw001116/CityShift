@@ -4,9 +4,11 @@
 
 ## English
 
-[**Explore all six playable roles · V8.0 → V10.0**](Gallery/README.md#english)
+[**Explore all six playable roles · V8.0 → V10.3**](Gallery/README.md#english)
 
-![Blender portraits of the three V10.0 citizens](Gallery/People100.jpg)
+![V10.3 · Blender render of all six roles in the plaza](Gallery/CityShift_V103_street.jpg)
+
+**V10.3** · Six citizen looks, three animals and two vehicles share the same city. [What changed](CHANGELOG.md#english)
 
 **Which pigeon in the plaza is a player?**
 
@@ -24,7 +26,7 @@ A pedestrian waits at a crosswalk. A pigeon slips under a bench. A taxi stops at
 
 ![A taxi on a wet street outside the shops at dusk](Screenshots/CityShift_V98_Night.jpg)
 
-Both images are Blender previews made with models and textures from the V9.8 development build. Lighting and reflections may look different in the game.
+The two V9.8 images below the introduction are Blender previews made with models and textures from the V9.8 development build. Lighting and reflections may look different in the game.
 
 [Read the development log](CHANGELOG.md#english)
 
@@ -34,9 +36,11 @@ This repository contains the game overview and public development notes. The rel
 
 ## 한국어
 
-[**여섯 캐릭터의 변천사 보기 · V8.0 → V10.0**](Gallery/README.md#한국어)
+[**여섯 캐릭터의 변천사 보기 · V8.0 → V10.3**](Gallery/README.md#한국어)
 
-![V10.0 시민 세 명의 얼굴과 옷차림을 비교한 블렌더 렌더](Gallery/People100.jpg)
+![V10.3 · 여섯 역할이 모인 광장의 블렌더 렌더](Gallery/CityShift_V103_street.jpg)
+
+**V10.3** · 시민 외형 6종과 동물 3종, 탈것 2종이 같은 도시에 모였다. [변경 기록](CHANGELOG.md#한국어)
 
 **광장에 있는 비둘기 중 누가 플레이어일까?**
 
