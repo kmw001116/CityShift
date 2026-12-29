@@ -6,6 +6,14 @@
 
 [Back to the game overview](README.md#english)
 
+### V10.0 · Three faces in the crowd
+
+Swept hair and glasses, freckles and a scarf, a beard and a ribbed beanie give each citizen a distinct profile. Bag straps, collars and sneakers help distinguish them from behind. [Compare the models](Gallery/README.md#english)
+
+### V9.9 · Animals and citizens
+
+The dog gained a new muzzle and tail shape. The cat gained grey stripes. The three citizens received new facial contours and hairstyles.
+
 ### V9.8 · A rainy evening
 
 After a shower, shop lights now reflect in patches of water between rough paving stones. Two overlapping mountain ridges frame the far end of the main road. We also tuned the sense of speed during movement separately from image clarity while aiming.
@@ -31,6 +39,14 @@ The original idea was to spot a player hiding in a flock of pigeons. Moving the 
 ## 한국어
 
 [게임 소개로 돌아가기](README.md#한국어)
+
+### V10.0 · 시민 세 명의 인상
+
+안경과 옆으로 넘긴 머리, 주근깨와 목도리, 수염과 골지 비니로 세 사람을 구분했다. 뒤에서 봐도 가방끈과 옷깃, 운동화가 눈에 들어오도록 다듬었다. [이전 버전과 비교하기](Gallery/README.md#한국어)
+
+### V9.9 · 동물과 시민
+
+강아지의 얼굴과 꼬리를 다듬고 고양이에 회색 줄무늬를 더했다. 시민은 얼굴 윤곽과 머리 모양을 바꿨다.
 
 ### V9.8 · 비 오는 저녁
 

@@ -4,6 +4,10 @@
 
 ## English
 
+[**Explore all six playable roles · V8.0 → V10.0**](Gallery/README.md#english)
+
+![Blender portraits of the three V10.0 citizens](Gallery/People100.jpg)
+
 **Which pigeon in the plaza is a player?**
 
 A third-person multiplayer game of hide-and-seek built with Unreal Engine 5 · Windows · In development
@@ -29,6 +33,10 @@ This repository contains the game overview and public development notes. The rel
 ---
 
 ## 한국어
+
+[**여섯 캐릭터의 변천사 보기 · V8.0 → V10.0**](Gallery/README.md#한국어)
+
+![V10.0 시민 세 명의 얼굴과 옷차림을 비교한 블렌더 렌더](Gallery/People100.jpg)
 
 **광장에 있는 비둘기 중 누가 플레이어일까?**
 
