@@ -4,6 +4,8 @@
 
 ## English
 
+**[Latest updates · V10.7 → V10.4](CHANGELOG.md#english)** · Flight animation, wire perching, role abilities and health HUD
+
 [**Explore all six playable roles · V8.0 → V10.3**](Gallery/README.md#english)
 
 ![V10.3 · Blender render of all six roles in the plaza](Gallery/CityShift_V103_street.jpg)
@@ -35,6 +37,8 @@ This repository contains the game overview and public development notes. The rel
 ---
 
 ## 한국어
+
+**[최신 업데이트 · V10.7 → V10.4](CHANGELOG.md#한국어)** · 비행 모션, 전깃줄 위장, 역할별 능력, 체력창
 
 [**여섯 캐릭터의 변천사 보기 · V8.0 → V10.3**](Gallery/README.md#한국어)
 
